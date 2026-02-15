@@ -1,0 +1,20 @@
+{
+  "name": "login_signup",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "Backend": "cd Backend && npm start",
+    "Frontend": "cd Frontend && npm run dev",
+    "start": "concurrently \"npm run Backend\" \"npm run Frontend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "concurrently": "^9.2.1"
+  }
+}
